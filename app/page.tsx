@@ -24,7 +24,7 @@ export default function HomePage() {
                   Freight Shipping
                 </h4>
                 <p className="text-xs text-slate-500">
-                  Fast worldwide logistics
+                  Visit Our Shop or Get Local Delivery
                 </p>
               </div>
             </div>
